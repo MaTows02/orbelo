@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Orbelo — icône d'application</title>
+<rect x="8" y="8" width="240" height="240" rx="56" fill="#1B2026"/>
+<g fill="none" stroke-width="30" stroke-linecap="round">
+<path d="M189.45 98.87A68 68 0 0 1 189.45 157.13 M157.13 189.45A68 68 0 0 1 98.87 189.45 M66.55 157.13A68 68 0 0 1 66.55 98.87" stroke="#D9DEE3"/>
+<path d="M98.87 66.55A68 68 0 0 1 157.13 66.55" stroke="#2DB386"/>
+</g>
+<circle cx="128" cy="128" r="17" fill="#2DB386"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Orbelo — barre des tâches sombre</title>
+<g fill="none" stroke-width="52" stroke-linecap="round">
+<path d="M207.77 101.67A84 84 0 0 1 207.77 154.33 M154.33 207.77A84 84 0 0 1 101.67 207.77 M48.23 154.33A84 84 0 0 1 48.23 101.67" stroke="#F2F4F6"/>
+<path d="M101.67 48.23A84 84 0 0 1 154.33 48.23" stroke="#3CC79A"/>
+</g>
+<circle cx="128" cy="128" r="30" fill="#3CC79A"/>
+</svg>

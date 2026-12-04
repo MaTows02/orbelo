@@ -1,0 +1,8 @@
+[package]
+name = "radial-core"
+description = "Géométrie, hit-test et modèle du menu radial (sans dépendance, testable sur toute plateforme)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

@@ -1,0 +1,11 @@
+[alias]
+# Outils de développement : `cargo xtask licenses`, `cargo xtask dist`.
+xtask = "run --quiet --release --package xtask --"
+
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"
+
+# Runtime C de Microsoft lié statiquement : l'exécutable ne dépend d'aucun
+# « Visual C++ Redistributable » (vcruntime140.dll) sur la machine cible.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

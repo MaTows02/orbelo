@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Orbelo — logo pour fond sombre</title>
+<g fill="none" stroke-width="36" stroke-linecap="round">
+<path d="M203.68 91.54A84 84 0 0 1 203.68 164.46 M164.46 203.68A84 84 0 0 1 91.54 203.68 M52.32 164.46A84 84 0 0 1 52.32 91.54" stroke="#E3E7EB"/>
+<path d="M91.54 52.32A84 84 0 0 1 164.46 52.32" stroke="#3CC79A"/>
+</g>
+<circle cx="128" cy="128" r="21" fill="#3CC79A"/>
+</svg>

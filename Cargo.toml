@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/radial-core",
+  "crates/fileops",
+  "crates/settings",
+  "crates/engines",
+  "crates/install",
+  "crates/orbelo",
+  "crates/shell-ext",
+  "crates/setup",
+  "xtask",
+]
+
+[workspace.package]
+version = "0.4.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.87"
+
+# Profil de distribution : à comparer (taille / vitesse / RAM) avec opt-level = "s"
+# en phase 6. Aucun réglage n'est considéré comme définitif sans mesure.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+# "unwind" (et non "abort") : une panique dans un décodeur sur un fichier
+# malformé est rattrapée et devient une erreur, sans faire tomber l'application.
+panic = "unwind"
+strip = true
+debug = false
+
+# Profil pour le profilage WPR/WPA : mêmes optimisations, symboles conservés.
+[profile.profiling]
+inherits = "release"
+strip = false
+debug = "line-tables-only"

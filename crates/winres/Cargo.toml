@@ -1,0 +1,8 @@
+[package]
+name = "winres"
+description = "Ressources Windows (icônes, version, manifeste) écrites en Rust pour les build.rs d'Orbelo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
